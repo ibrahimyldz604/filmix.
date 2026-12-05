@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filmix</title>
+<style>
+body{margin:0;background:#090909;color:white;font-family:Arial}
+header{padding:22px;background:#151515;color:#ed1c24;font-size:30px;font-weight:bold}
+h1{padding:20px}
+p{color:#aaa}
+.movies{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;padding:15px}
+.movie{background:#202020;border-radius:12px;overflow:hidden}
+.poster{height:170px;background:linear-gradient(135deg,#8b2028,#171717);display:flex;align-items:end;padding:12px;font-size:20px;font-weight:bold}
+button{background:#ed1c24;color:white;border:0;padding:12px;border-radius:8px;margin:10px}
+</style>
+</head>
+<body>
+<header>▶ FILMIX</header>
+<h1>Filmler ve Diziler</h1>
+<p style="padding:0 20px">En sevdiğin yapımları keşfet.</p>
+<div class="movies">
+<div class="movie"><div class="poster">Aksiyon</div><button>Keşfet</button></div>
+<div class="movie"><div class="poster" style="background:linear-gradient(135deg,#244b75,#111)">Bilim Kurgu</div><button>Keşfet</button></div>
+<div class="movie"><div class="poster" style="background:linear-gradient(135deg,#76503b,#111)">Dram</div><button>Keşfet</button></div>
+<div class="movie"><div class="poster" style="background:linear-gradient(135deg,#28644c,#111)">Macera</div><button>Keşfet</button></div>
+</div>
+</body>
+</html>
